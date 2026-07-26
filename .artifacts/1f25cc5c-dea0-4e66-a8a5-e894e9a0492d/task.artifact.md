@@ -1,0 +1,7 @@
+- [x] Remove H2 dependencies from `build.gradle.kts`
+- [x] Simplify `application.yaml` (remove H2 fallbacks)
+- [x] Refactor `Postgres.kt` (remove H2 logic)
+- [x] Refactor `Exposed.kt` (remove H2 logic)
+- [x] Refactor `Products.kt` (remove H2 logic)
+- [x] Delete `docker-compose.yml`
+- [/] Verify build and log resilience

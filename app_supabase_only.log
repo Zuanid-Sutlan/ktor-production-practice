@@ -1,0 +1,10 @@
+> Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :processResources
+> Task :compileKotlin
+> Task :compileJava NO-SOURCE
+> Task :classes
+
+> Task :run
+2026-07-25 20:29:06.570 [main] INFO  Application - Autoreload is disabled because the development mode is off.
+2026-07-25 20:29:07.240 [main] INFO  Application - Connecting to postgres database at jdbc:postgresql://db.fpndpoxhfltbruxeknbg.supabase.co:6543/postgres?sslmode=require
+2026-07-25 20:29:07.346 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...

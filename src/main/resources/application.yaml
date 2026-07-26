@@ -1,0 +1,20 @@
+ktor:
+  deployment:
+    port: 8080
+  application:
+    modules:
+      - com.example.SerializationKt.configureSerialization
+      - com.example.PostgresKt.configurePostgres
+      - com.example.ExposedKt.configureExposed
+      - com.example.ProductsKt.configureProducts
+      - com.example.RoutingKt.configureRouting
+
+postgres:
+  url: ${POSTGRES_URL:jdbc:postgresql://aws-0-ap-southeast-1.pooler.supabase.com:6543/postgres?sslmode=require&prepareThreshold=0}
+  user: ${POSTGRES_USER:postgres.fpndpoxhfltbruxeknbg}
+  password: ${POSTGRES_PASSWORD:y8yUaAyKb6Orwfg9}
+
+exposed:
+  url: ${EXPOSED_URL:r2dbc:postgresql://aws-0-ap-southeast-1.pooler.supabase.com:6543/postgres?sslmode=require}
+  user: ${EXPOSED_USER:postgres.fpndpoxhfltbruxeknbg}
+  password: ${EXPOSED_PASSWORD:y8yUaAyKb6Orwfg9}

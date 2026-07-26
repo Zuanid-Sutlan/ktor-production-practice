@@ -1,0 +1,20 @@
+> Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :compileKotlin UP-TO-DATE
+> Task :compileJava NO-SOURCE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+
+> Task :run
+2026-07-25 21:20:34.947 [main] INFO  Application - Autoreload is disabled because the development mode is off.
+2026-07-25 21:20:35.431 [main] INFO  Application - Connecting to postgres database at jdbc:postgresql://aws-0-ap-southeast-1.pooler.supabase.com:6543/postgres?sslmode=require&prepareThreshold=0
+2026-07-25 21:20:35.512 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-25 21:20:37.845 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@5a1c3cb4
+2026-07-25 21:20:37.849 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-25 21:20:38.045 [main] INFO  Application - Connecting Exposed to r2dbc:postgresql://aws-0-ap-southeast-1.pooler.supabase.com:6543/postgres?sslmode=require
+2026-07-25 21:20:38.060 [main] INFO  Application - Connecting to postgres database at jdbc:postgresql://aws-0-ap-southeast-1.pooler.supabase.com:6543/postgres?sslmode=require&prepareThreshold=0
+2026-07-25 21:20:38.062 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-07-25 21:20:39.162 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@1b7a52dd
+2026-07-25 21:20:39.165 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-07-25 21:20:39.301 [main] INFO  Application - Application started in 4.978 seconds.
+2026-07-25 21:20:39.370 [DefaultDispatcher-worker-1] INFO  Application - Responding at http://0.0.0.0:8080
+2026-07-25 21:20:46.179 [DefaultDispatcher-worker-1] INFO  Application - Exposed module initialized successfully

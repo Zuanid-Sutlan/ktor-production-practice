@@ -1,0 +1,5 @@
+- [x] Add R2DBC PostgreSQL dependency
+- [x] Update `application.yaml` with Supabase connection details
+- [x] Update `Postgres.kt` to connect to Supabase using JDBC
+- [x] Update `Exposed.kt` to connect to Supabase using R2DBC
+- [x] Verify the configuration and build

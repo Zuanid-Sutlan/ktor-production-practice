@@ -1,0 +1,19 @@
+> Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :compileKotlin UP-TO-DATE
+> Task :compileJava NO-SOURCE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+
+> Task :run
+2026-07-25 19:59:12.056 [main] INFO  Application - Autoreload is disabled because the development mode is off.
+2026-07-25 19:59:13.090 [main] INFO  Application - Using embedded H2 database
+2026-07-25 19:59:13.204 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-25 19:59:14.392 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:test user=ROOT
+2026-07-25 19:59:14.428 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-25 19:59:14.693 [main] INFO  Application - Connecting Exposed to r2dbc:h2:mem:///test;DB_CLOSE_DELAY=-1 (mode: h2)
+2026-07-25 19:59:16.073 [main] INFO  Application - Using embedded H2 database
+2026-07-25 19:59:16.074 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Starting...
+2026-07-25 19:59:16.079 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:test user=ROOT
+2026-07-25 19:59:16.081 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-2 - Start completed.
+2026-07-25 19:59:16.117 [main] INFO  Application - Application started in 5.177 seconds.
+2026-07-25 19:59:16.900 [DefaultDispatcher-worker-1] INFO  Application - Responding at http://0.0.0.0:8080

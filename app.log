@@ -1,0 +1,10 @@
+> Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :compileKotlin UP-TO-DATE
+> Task :compileJava NO-SOURCE
+> Task :processResources UP-TO-DATE
+> Task :classes UP-TO-DATE
+
+> Task :run
+2026-07-25 19:18:02.079 [main] INFO  Application - Autoreload is disabled because the development mode is off.
+2026-07-25 19:18:02.744 [main] INFO  Application - Using embedded H2 database
+2026-07-25 19:18:02.798 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...

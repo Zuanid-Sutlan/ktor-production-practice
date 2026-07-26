@@ -1,0 +1,49 @@
+> Task :checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :compileKotlin UP-TO-DATE
+> Task :compileJava NO-SOURCE
+> Task :processResources
+> Task :classes
+
+> Task :run
+2026-07-25 21:06:25.700 [main] INFO  Application - Autoreload is disabled because the development mode is off.
+2026-07-25 21:06:26.295 [main] INFO  Application - Connecting to postgres database at jdbc:postgresql://aws-0-ap-southeast-1.pooler.supabase.com:6543/postgres?sslmode=require&prepareThreshold=0
+2026-07-25 21:06:26.392 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-07-25 21:06:29.607 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@4dba773d
+2026-07-25 21:06:29.610 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-07-25 21:06:29.891 [main] INFO  Application - Connecting Exposed to r2dbc:postgresql://aws-0-ap-southeast-1.pooler.supabase.com:5432/postgres?sslmode=require
+Exception in thread "main" java.lang.AbstractMethodError: Receiver class io.r2dbc.postgresql.PostgresqlConnection does not define or inherit an implementation of the resolved method 'abstract org.reactivestreams.Publisher beginTransaction(io.r2dbc.spi.TransactionDefinition)' of interface io.r2dbc.spi.Connection.
+	at org.jetbrains.exposed.v1.r2dbc.statements.R2dbcConnectionImpl.withConnection(R2dbcConnectionImpl.kt:247)
+	at org.jetbrains.exposed.v1.r2dbc.statements.R2dbcConnectionImpl.access$withConnection(R2dbcConnectionImpl.kt:44)
+	at org.jetbrains.exposed.v1.r2dbc.statements.R2dbcConnectionImpl$withConnection$1.invokeSuspend(R2dbcConnectionImpl.kt)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:256)
+	at kotlinx.coroutines.BlockingCoroutine.joinBlocking(Builders.kt:54)
+	at kotlinx.coroutines.BuildersKt__BuildersKt.runBlockingImpl(Builders.kt:30)
+	at kotlinx.coroutines.BuildersKt.runBlockingImpl(Unknown Source)
+	at kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK(Builders.concurrent.kt:172)
+	at kotlinx.coroutines.BuildersKt.runBlockingK(Unknown Source)
+	at kotlinx.coroutines.BuildersKt__Builders_concurrentKt.runBlockingK$default(Builders.concurrent.kt:157)
+	at kotlinx.coroutines.BuildersKt.runBlockingK$default(Unknown Source)
+	at io.ktor.server.engine.EmbeddedServer.avoidingDoubleStartup(EmbeddedServerJvm.kt:510)
+	at io.ktor.server.engine.EmbeddedServer.instantiateAndConfigureApplication(EmbeddedServerJvm.kt:438)
+	at io.ktor.server.engine.EmbeddedServer.createApplication(EmbeddedServerJvm.kt:215)
+	at io.ktor.server.engine.EmbeddedServer.start(EmbeddedServerJvm.kt:369)
+	at io.ktor.server.netty.EngineMain.main(EngineMain.kt:25)
+
+> Task :run FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':run' (registered by plugin class 'org.gradle.api.plugins.ApplicationPlugin').
+> Process 'command '/Users/apple/Applications/Android Studio.app/Contents/jbr/Contents/Home/bin/java'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 25s
+3 actionable tasks: 2 executed, 1 up-to-date
